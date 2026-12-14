@@ -1,0 +1,483 @@
+[
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/01_introduction.tex",
+    "start": 52,
+    "end": 54,
+    "labels": [
+      "thm:intro-partial"
+    ],
+    "caption": "Simultaneous partial compatibility",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 3,
+    "number": "Theorem 1.1",
+    "sha256": "37d1460ef780cdb40a96a4470772b013cbccc2d4bf9a0781027c0276e2688612"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/01_introduction.tex",
+    "start": 69,
+    "end": 79,
+    "labels": [
+      "thm:intro-gap"
+    ],
+    "caption": "Arithmetic gaps and composition",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 4,
+    "number": "Theorem 1.2",
+    "sha256": "4b09c7a923f15bdda328fe5a53d9fc273f49df1aebca5e0e1f5914098910fa82"
+  },
+  {
+    "env": "proposition",
+    "source": "N3_publication/sections/01_introduction.tex",
+    "start": 84,
+    "end": 90,
+    "labels": [
+      "prop:baseline"
+    ],
+    "caption": "Logarithmic disjoint packing",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 4,
+    "number": "Proposition 1.3",
+    "sha256": "a1905361230569007754d4d3225cc015e44dfb2328b141eb1ed20cbb400d4fd6"
+  },
+  {
+    "env": "lemma",
+    "source": "N3_publication/sections/02_arithmetic.tex",
+    "start": 6,
+    "end": 12,
+    "labels": [
+      "lem:norm"
+    ],
+    "caption": "Uniform norm count",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 7,
+    "number": "Lemma 2.1",
+    "sha256": "2509ac5bb299be83981ea51e340b696405726d99ea4f3f0ddfba8baf5c132a87"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/02_arithmetic.tex",
+    "start": 29,
+    "end": 36,
+    "labels": [
+      "thm:pairs"
+    ],
+    "caption": "Uniform pair count",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 7,
+    "number": "Theorem 2.2",
+    "sha256": "bb6a4c4875cd6d3904f2b5f9bda75bd299fb86a58a79bdef7a1ce9f611a675b8"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/02_arithmetic.tex",
+    "start": 77,
+    "end": 89,
+    "labels": [
+      "thm:sieve",
+      "eq:sieveone",
+      "eq:sievehalf",
+      "eq:alphabet"
+    ],
+    "caption": "Uniform odd-factor sieve",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 8,
+    "number": "Theorem 2.3",
+    "sha256": "4127f2df1773e195df579b34d818ebfde901398b75fc91ada470413567a1a33e"
+  },
+  {
+    "env": "lemma",
+    "source": "N3_publication/sections/03_local.tex",
+    "start": 12,
+    "end": 19,
+    "labels": [
+      "lem:resultant"
+    ],
+    "caption": "A common divisor pays for the separation",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 10,
+    "number": "Lemma 3.1",
+    "sha256": "df0ca26e0c37796ae00112cae85819ecdf560b0e197a968ca07e3ff037e7eb9f"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/03_local.tex",
+    "start": 23,
+    "end": 30,
+    "labels": [
+      "thm:fibre",
+      "eq:fibre"
+    ],
+    "caption": "Exact window fibre",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 10,
+    "number": "Theorem 3.2",
+    "sha256": "d56b703438b0dfe6b28e278e616b069d3addaad5b45e8f5641c353f98ff8f67e"
+  },
+  {
+    "env": "proposition",
+    "source": "N3_publication/sections/03_local.tex",
+    "start": 36,
+    "end": 45,
+    "labels": [
+      "prop:repair-window"
+    ],
+    "caption": "Optimal repair inside one window",
+    "refs": [
+      "eq:fibre"
+    ],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 10,
+    "number": "Proposition 3.3",
+    "sha256": "53b4ead314ec9532d5c517a525ae910b37170017551ae5012bab2dcf6e83db36"
+  },
+  {
+    "env": "corollary",
+    "source": "N3_publication/sections/03_local.tex",
+    "start": 56,
+    "end": 63,
+    "labels": [
+      "cor:average-window"
+    ],
+    "caption": "Average exceptional fraction",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 11,
+    "number": "Corollary 3.4",
+    "sha256": "8abf6a4700d956592e4b3f3ea9f4e80c4744612d55f27c50791132e004e2008b"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/03_local.tex",
+    "start": 73,
+    "end": 80,
+    "labels": [
+      "thm:gluing",
+      "eq:closed"
+    ],
+    "caption": "Exact gluing criterion",
+    "refs": [
+      "eq:closed"
+    ],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 11,
+    "number": "Theorem 3.5",
+    "sha256": "216992a95490511f8477cddb9b8497a2c4b306113a0d5ed8e1e4356009b75492"
+  },
+  {
+    "env": "proposition",
+    "source": "N3_publication/sections/03_local.tex",
+    "start": 103,
+    "end": 105,
+    "labels": [
+      "prop:tjoin"
+    ],
+    "caption": "Repair as a minimum join",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 12,
+    "number": "Proposition 3.7",
+    "sha256": "45688ac9cde09ccbac263f7d9646b8454bbbe913f2b4f4657333c3d14e4db1bb"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/04_partial.tex",
+    "start": 24,
+    "end": 35,
+    "labels": [
+      "thm:partial",
+      "eq:partialweight"
+    ],
+    "caption": "Quantitative common-table construction",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 13,
+    "number": "Theorem 4.1",
+    "sha256": "2a2212037407c2a956cc12c6e759ef1ce817f0cd81a206fde42532ff80072867"
+  },
+  {
+    "env": "proposition",
+    "source": "N3_publication/sections/04_partial.tex",
+    "start": 74,
+    "end": 76,
+    "labels": [
+      "prop:two-traces"
+    ],
+    "caption": "Exact fibre after two full traces",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 15,
+    "number": "Proposition 4.2",
+    "sha256": "317e9324b9cfe09434bba94d9bba5b5c6868c76b842c5964ea53543f4ef2c581"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/05_geometry.tex",
+    "start": 5,
+    "end": 11,
+    "labels": [
+      "thm:width",
+      "eq:width"
+    ],
+    "caption": "All sizes, bounded width",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 15,
+    "number": "Theorem 5.1",
+    "sha256": "ffbf467008177d391d6921269ad2cc0c1cd3c5c9eea9c271fe552330032c1c90"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/05_geometry.tex",
+    "start": 50,
+    "end": 56,
+    "labels": [
+      "thm:exclusive"
+    ],
+    "caption": "A singly represented trace",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 16,
+    "number": "Theorem 5.2",
+    "sha256": "e4fd788e8f348eed0a4a045db590938b3e981ceb429a549a8a0d64aa106de35a"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/05_geometry.tex",
+    "start": 78,
+    "end": 85,
+    "labels": [
+      "thm:fixed-size"
+    ],
+    "caption": "Bounded size and width",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 17,
+    "number": "Theorem 5.3",
+    "sha256": "acdcb8101deea044398a22612e4be722ad413b118ccd75360762760b28d56971"
+  },
+  {
+    "env": "proposition",
+    "source": "N3_publication/sections/05_geometry.tex",
+    "start": 118,
+    "end": 133,
+    "labels": [
+      "prop:centres",
+      "eq:centre-norm",
+      "eq:centre-divisors"
+    ],
+    "caption": "Exact rational-centre correspondence",
+    "refs": [
+      "eq:centre-norm"
+    ],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 18,
+    "number": "Proposition 5.4",
+    "sha256": "989269b29b1d8650ab778a37b582512917f780e2210cda8d1ef1c2ab71353027"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/05_geometry.tex",
+    "start": 142,
+    "end": 148,
+    "labels": [
+      "thm:denominators"
+    ],
+    "caption": "Denominator diversity",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 19,
+    "number": "Theorem 5.5",
+    "sha256": "bd46c10972d6f8de826b2316d10de970b1e0d9d6e44224ac29abfe376501daa4"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/06_curves.tex",
+    "start": 10,
+    "end": 14,
+    "labels": [
+      "thm:curve"
+    ],
+    "caption": "Fixed-curve barrier",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 20,
+    "number": "Theorem 6.1",
+    "sha256": "04f6dcca70150aded888c28a6aba93712ec2906b4ba19e22d6ed7d4c61d3c38c"
+  },
+  {
+    "env": "lemma",
+    "source": "N3_publication/sections/06_curves.tex",
+    "start": 18,
+    "end": 23,
+    "labels": [
+      "lem:homogeneous-gcd"
+    ],
+    "caption": "A fixed gcd for primitive evaluations",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 20,
+    "number": "Lemma 6.2",
+    "sha256": "980a557a2a35a80088ad7815325b8f126953ac300c3405216d8de2eae500e864"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/07_transport.tex",
+    "start": 33,
+    "end": 41,
+    "labels": [
+      "thm:algebraic-library",
+      "eq:algebraic-library"
+    ],
+    "caption": "Algebraic-library barrier",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 24,
+    "number": "Theorem 7.1",
+    "sha256": "42a8cd8aa99a8e87f1a93f5f3c268186b01e8727471bf731dbd2efbbbd63e8eb"
+  },
+  {
+    "env": "proposition",
+    "source": "N3_publication/sections/07_transport.tex",
+    "start": 81,
+    "end": 87,
+    "labels": [
+      "prop:ratios"
+    ],
+    "caption": "Exact-ratio libraries",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 25,
+    "number": "Proposition 7.2",
+    "sha256": "ec5fd1c5f541f2f67fdee7f105ae4fef97ae583791079f38256ff142a47be194"
+  },
+  {
+    "env": "proposition",
+    "source": "N3_publication/sections/08_gap.tex",
+    "start": 17,
+    "end": 19,
+    "labels": [
+      "prop:hitting"
+    ],
+    "caption": "Integral-cover interpretation",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 26,
+    "number": "Proposition 8.1",
+    "sha256": "d81fe0805b6dbec7487c3a00d5ed8885250a0f5b700b0399f5ad9a60359a3a08"
+  },
+  {
+    "env": "lemma",
+    "source": "N3_publication/sections/08_gap.tex",
+    "start": 28,
+    "end": 35,
+    "labels": [
+      "lem:odd-pell"
+    ],
+    "caption": "Classical odd nonresidue criterion, specialised",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 27,
+    "number": "Lemma 8.2",
+    "sha256": "f5ebd91b58865b5239414d2dafc11e62a5ee4900aeb60de1921bfc18d11c71e9"
+  },
+  {
+    "env": "corollary",
+    "source": "N3_publication/sections/08_gap.tex",
+    "start": 49,
+    "end": 53,
+    "labels": [
+      "cor:realisation"
+    ],
+    "caption": "Arithmetic realisation",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 27,
+    "number": "Corollary 8.3",
+    "sha256": "407e03c3801756f228bffe25cb667f5d7a99d26cf84e9764e1f9b709fc4867b4"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/08_gap.tex",
+    "start": 60,
+    "end": 66,
+    "labels": [
+      "thm:large-gap"
+    ],
+    "caption": "Arbitrarily large arithmetic gaps",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 27,
+    "number": "Theorem 8.4",
+    "sha256": "17461d7b0d69734c585e052e2caf3570e3fa9cbc7d69a5a6d00456d11cd79b89"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/10_composition.tex",
+    "start": 5,
+    "end": 9,
+    "labels": [
+      "thm:twofamilies"
+    ],
+    "caption": "Two-family composition",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 31,
+    "number": "Theorem 10.1",
+    "sha256": "7c0f6218a99d6a2feb07b0ec6e6a658856ab63fae345a446b043385b5772dd3c"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/10_composition.tex",
+    "start": 77,
+    "end": 83,
+    "labels": [
+      "thm:fivefamilies"
+    ],
+    "caption": "Five-family obstruction on actual readings",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 33,
+    "number": "Theorem 10.2",
+    "sha256": "4f896033986ea04c28e8b51aed0f322dcaa313178c7f243185a38764514397f9"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/appendix_rank.tex",
+    "start": 8,
+    "end": 15,
+    "labels": [
+      "thm:log-rank"
+    ],
+    "caption": "A growing full-rank window",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 35,
+    "number": "Theorem A.1",
+    "sha256": "2a407418a6b8ce59898b0b53c774099c3d9d7020e26b90ad859254bf3debb5aa"
+  },
+  {
+    "env": "theorem",
+    "source": "N3_publication/sections/appendix_entropy.tex",
+    "start": 8,
+    "end": 19,
+    "labels": [
+      "thm:entropy"
+    ],
+    "caption": "A full language with zero measured entropy",
+    "refs": [],
+    "pdf": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+    "page": 36,
+    "number": "Theorem B.1",
+    "sha256": "5c03ea0cdf2f898e4405119cd8c7480526781b767be219a89b3d71d89bcfea4f"
+  }
+]

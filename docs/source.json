@@ -1,0 +1,25 @@
+{
+  "id": 23319030,
+  "title": "Local freedom and capacity barriers in quadratic trace reconstruction",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.23319030",
+  "conceptdoi": "10.5281/zenodo.23319029",
+  "publication_date": "2026-10-12",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "N3_local_freedom_capacity_barriers_publication_en.pdf",
+      "url": "https://zenodo.org/api/records/23319030/files/N3_local_freedom_capacity_barriers_publication_en.pdf/content",
+      "size": 792485,
+      "checksum": "md5:5375cfdb9aafdb1a0abefa1f45890e30",
+      "sha256": "cd734ff59033270196337fa8a36de8ccb4a577b02535c1fd13b9abd5455ce414"
+    },
+    {
+      "filename": "N3_archive_publication.zip",
+      "url": "https://zenodo.org/api/records/23319030/files/N3_archive_publication.zip/content",
+      "size": 1240106,
+      "checksum": "md5:d70f7d20acc0eb96b3b4833b288e9034",
+      "sha256": "2c68a22ae97ed02d567b9725ea3a4bae23c138960c0f71c637b6298c69f4915e"
+    }
+  ]
+}
