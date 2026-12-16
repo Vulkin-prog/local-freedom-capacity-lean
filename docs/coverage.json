@@ -1,0 +1,16 @@
+{
+  "paper": 23319030,
+  "entry": "Lemma 3.1",
+  "tex": "N3_publication/sections/03_local.tex",
+  "start": 12,
+  "end": 19,
+  "statement_sha256": "df0ca26e0c37796ae00112cae85819ecdf560b0e197a968ca07e3ff037e7eb9f",
+  "status": "strengthened",
+  "declarations": [
+    "LocalFreedom.factorization",
+    "LocalFreedom.divisor",
+    "LocalFreedom.size",
+    "LocalFreedom.nonzero",
+    "LocalFreedom.separation"
+  ]
+}

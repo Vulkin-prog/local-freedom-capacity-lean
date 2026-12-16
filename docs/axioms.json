@@ -1,0 +1,66 @@
+{
+  "LocalFreedom.Allowed": {
+    "axioms": [],
+    "file": "LocalFreedom.lean",
+    "kind": "def"
+  },
+  "LocalFreedom.divisor": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LocalFreedom.lean",
+    "kind": "theorem"
+  },
+  "LocalFreedom.factorization": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LocalFreedom.lean",
+    "kind": "theorem"
+  },
+  "LocalFreedom.nonzero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LocalFreedom.lean",
+    "kind": "theorem"
+  },
+  "LocalFreedom.positive_of_negative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LocalFreedom.lean",
+    "kind": "theorem"
+  },
+  "LocalFreedom.resultant": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "LocalFreedom.lean",
+    "kind": "def"
+  },
+  "LocalFreedom.separation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LocalFreedom.lean",
+    "kind": "theorem"
+  },
+  "LocalFreedom.size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "LocalFreedom.lean",
+    "kind": "theorem"
+  }
+}
